@@ -1,7 +1,7 @@
-// Données SIKA INVEST — Mis à jour le 31/12/2026 22:46
+// Données SIKA INVEST — Mis à jour le 01/01/2027 22:50
 // Source : brvm.org · 39/44 cours live
 const dailyData = {
-  "date": "31/12/2026 22:46",
+  "date": "01/01/2027 22:50",
   "valeurs": [
     {
       "t": "SPHC",
@@ -14,32 +14,32 @@ const dailyData = {
       "div": 12.5,
       "per": 7.2,
       "per_s": 8,
-      "rsi": 38,
+      "rsi": 55,
       "tend": "up",
-      "conviction": 64,
+      "conviction": 57,
       "signal": "ACHAT",
       "source": "live",
-      "actu": "Score 64/100 · RSI 38 · ACHAT.",
-      "risq": "Source: brvm.org · 31/12/2026 22:46"
+      "actu": "Score 57/100 · RSI 55 · ACHAT.",
+      "risq": "Source: brvm.org · 01/01/2027 22:50"
     },
     {
-      "t": "TTLS",
-      "nom": "TOTAL SENEGAL",
-      "pays": "SN",
-      "sec": "EN",
-      "cours": 5213,
-      "var": 3400,
+      "t": "ORGT",
+      "nom": "ORAGROUP TG",
+      "pays": "TG",
+      "sec": "SF",
+      "cours": 2394,
+      "var": 2595,
       "vol": 0,
-      "div": 9.1,
-      "per": 9,
-      "per_s": 10,
-      "rsi": 45,
+      "div": 7.5,
+      "per": 8.1,
+      "per_s": 9,
+      "rsi": 37,
       "tend": "up",
-      "conviction": 60,
+      "conviction": 54,
       "signal": "ACHAT",
       "source": "live",
-      "actu": "Score 60/100 · RSI 45 · ACHAT.",
-      "risq": "Source: brvm.org · 31/12/2026 22:46"
+      "actu": "Score 54/100 · RSI 37 · ACHAT.",
+      "risq": "Source: brvm.org · 01/01/2027 22:50"
     },
     {
       "t": "SOGB",
@@ -58,7 +58,26 @@ const dailyData = {
       "signal": "ACHAT",
       "source": "historique",
       "actu": "Score 53/100 · RSI 50 · ACHAT.",
-      "risq": "Données historiques · 31/12/2026 22:46"
+      "risq": "Données historiques · 01/01/2027 22:50"
+    },
+    {
+      "t": "TTLS",
+      "nom": "TOTAL SENEGAL",
+      "pays": "SN",
+      "sec": "EN",
+      "cours": 5213,
+      "var": 3400,
+      "vol": 0,
+      "div": 9.1,
+      "per": 9,
+      "per_s": 10,
+      "rsi": 50,
+      "tend": "up",
+      "conviction": 53,
+      "signal": "ACHAT",
+      "source": "live",
+      "actu": "Score 53/100 · RSI 50 · ACHAT.",
+      "risq": "Source: brvm.org · 01/01/2027 22:50"
     },
     {
       "t": "SEMC",
@@ -77,26 +96,26 @@ const dailyData = {
       "signal": "ACHAT",
       "source": "historique",
       "actu": "Score 50/100 · RSI 54 · ACHAT.",
-      "risq": "Données historiques · 31/12/2026 22:46"
+      "risq": "Données historiques · 01/01/2027 22:50"
     },
     {
-      "t": "NTLC",
-      "nom": "NESTLE CI",
+      "t": "PALC",
+      "nom": "PALM CI",
       "pays": "CI",
       "sec": "CB",
-      "cours": 534,
-      "var": 11690,
+      "cours": 1762,
+      "var": 8000,
       "vol": 0,
-      "div": 5.5,
+      "div": 17,
       "per": 7.2,
       "per_s": 8,
-      "rsi": 48,
+      "rsi": 69,
       "tend": "up",
       "conviction": 49,
       "signal": "ACHAT",
       "source": "live",
-      "actu": "Score 49/100 · RSI 48 · ACHAT.",
-      "risq": "Source: brvm.org · 31/12/2026 22:46"
+      "actu": "Score 49/100 · RSI 69 · ACHAT.",
+      "risq": "Source: brvm.org · 01/01/2027 22:50"
     },
     {
       "t": "STLC",
@@ -115,26 +134,7 @@ const dailyData = {
       "signal": "ACHAT",
       "source": "historique",
       "actu": "Score 49/100 · RSI 50 · ACHAT.",
-      "risq": "Données historiques · 31/12/2026 22:46"
-    },
-    {
-      "t": "BOABF",
-      "nom": "BOA BURKINA",
-      "pays": "BF",
-      "sec": "SF",
-      "cours": 2929,
-      "var": 7900,
-      "vol": 0,
-      "div": 7.2,
-      "per": 8.1,
-      "per_s": 9,
-      "rsi": 54,
-      "tend": "up",
-      "conviction": 47,
-      "signal": "ACHAT",
-      "source": "live",
-      "actu": "Score 47/100 · RSI 54 · ACHAT.",
-      "risq": "Source: brvm.org · 31/12/2026 22:46"
+      "risq": "Données historiques · 01/01/2027 22:50"
     },
     {
       "t": "BOAN",
@@ -147,13 +147,13 @@ const dailyData = {
       "div": 6,
       "per": 8.1,
       "per_s": 9,
-      "rsi": 57,
+      "rsi": 55,
       "tend": "up",
       "conviction": 47,
       "signal": "ACHAT",
       "source": "live",
-      "actu": "Score 47/100 · RSI 57 · ACHAT.",
-      "risq": "Source: brvm.org · 31/12/2026 22:46"
+      "actu": "Score 47/100 · RSI 55 · ACHAT.",
+      "risq": "Source: brvm.org · 01/01/2027 22:50"
     },
     {
       "t": "CIEC",
@@ -166,13 +166,13 @@ const dailyData = {
       "div": 8.5,
       "per": 9,
       "per_s": 10,
-      "rsi": 58,
+      "rsi": 57,
       "tend": "up",
       "conviction": 47,
       "signal": "ACHAT",
       "source": "live",
-      "actu": "Score 47/100 · RSI 58 · ACHAT.",
-      "risq": "Source: brvm.org · 31/12/2026 22:46"
+      "actu": "Score 47/100 · RSI 57 · ACHAT.",
+      "risq": "Source: brvm.org · 01/01/2027 22:50"
     },
     {
       "t": "ORAC",
@@ -185,32 +185,13 @@ const dailyData = {
       "div": 7.2,
       "per": 8.1,
       "per_s": 9,
-      "rsi": 58,
+      "rsi": 51,
       "tend": "up",
       "conviction": 47,
       "signal": "ACHAT",
       "source": "live",
-      "actu": "Score 47/100 · RSI 58 · ACHAT.",
-      "risq": "Source: brvm.org · 31/12/2026 22:46"
-    },
-    {
-      "t": "ORGT",
-      "nom": "ORAGROUP TG",
-      "pays": "TG",
-      "sec": "SF",
-      "cours": 2394,
-      "var": 2595,
-      "vol": 0,
-      "div": 7.5,
-      "per": 8.1,
-      "per_s": 9,
-      "rsi": 56,
-      "tend": "up",
-      "conviction": 47,
-      "signal": "ACHAT",
-      "source": "live",
-      "actu": "Score 47/100 · RSI 56 · ACHAT.",
-      "risq": "Source: brvm.org · 31/12/2026 22:46"
+      "actu": "Score 47/100 · RSI 51 · ACHAT.",
+      "risq": "Source: brvm.org · 01/01/2027 22:50"
     },
     {
       "t": "SDSC",
@@ -223,13 +204,13 @@ const dailyData = {
       "div": 6.5,
       "per": 9,
       "per_s": 10,
-      "rsi": 58,
+      "rsi": 59,
       "tend": "up",
       "conviction": 47,
       "signal": "ACHAT",
       "source": "live",
-      "actu": "Score 47/100 · RSI 58 · ACHAT.",
-      "risq": "Source: brvm.org · 31/12/2026 22:46"
+      "actu": "Score 47/100 · RSI 59 · ACHAT.",
+      "risq": "Source: brvm.org · 01/01/2027 22:50"
     },
     {
       "t": "SLBC",
@@ -242,32 +223,13 @@ const dailyData = {
       "div": 6,
       "per": 7.2,
       "per_s": 8,
-      "rsi": 55,
+      "rsi": 56,
       "tend": "up",
       "conviction": 47,
       "signal": "ACHAT",
       "source": "live",
-      "actu": "Score 47/100 · RSI 55 · ACHAT.",
-      "risq": "Source: brvm.org · 31/12/2026 22:46"
-    },
-    {
-      "t": "STAC",
-      "nom": "SETAO CI",
-      "pays": "CI",
-      "sec": "IN",
-      "cours": 2647,
-      "var": 2450,
-      "vol": 0,
-      "div": 6.5,
-      "per": 9,
-      "per_s": 10,
-      "rsi": 55,
-      "tend": "up",
-      "conviction": 47,
-      "signal": "ACHAT",
-      "source": "live",
-      "actu": "Score 47/100 · RSI 55 · ACHAT.",
-      "risq": "Source: brvm.org · 31/12/2026 22:46"
+      "actu": "Score 47/100 · RSI 56 · ACHAT.",
+      "risq": "Source: brvm.org · 01/01/2027 22:50"
     },
     {
       "t": "SICC",
@@ -286,7 +248,7 @@ const dailyData = {
       "signal": "ACHAT",
       "source": "historique",
       "actu": "Score 46/100 · RSI 28 · ACHAT.",
-      "risq": "Données historiques · 31/12/2026 22:46"
+      "risq": "Données historiques · 01/01/2027 22:50"
     },
     {
       "t": "SIVC",
@@ -299,13 +261,13 @@ const dailyData = {
       "div": 9,
       "per": 9,
       "per_s": 10,
-      "rsi": 66,
+      "rsi": 62,
       "tend": "up",
       "conviction": 45,
       "signal": "ACHAT",
       "source": "live",
-      "actu": "Score 45/100 · RSI 66 · ACHAT.",
-      "risq": "Source: brvm.org · 31/12/2026 22:46"
+      "actu": "Score 45/100 · RSI 62 · ACHAT.",
+      "risq": "Source: brvm.org · 01/01/2027 22:50"
     },
     {
       "t": "UNLC",
@@ -324,7 +286,7 @@ const dailyData = {
       "signal": "ACHAT",
       "source": "historique",
       "actu": "Score 45/100 · RSI 53 · ACHAT.",
-      "risq": "Données historiques · 31/12/2026 22:46"
+      "risq": "Données historiques · 01/01/2027 22:50"
     },
     {
       "t": "SHEC",
@@ -343,26 +305,7 @@ const dailyData = {
       "signal": "ACHAT",
       "source": "live",
       "actu": "Score 45/100 · RSI 49 · ACHAT.",
-      "risq": "Source: brvm.org · 31/12/2026 22:46"
-    },
-    {
-      "t": "PALC",
-      "nom": "PALM CI",
-      "pays": "CI",
-      "sec": "CB",
-      "cours": 1762,
-      "var": 8000,
-      "vol": 0,
-      "div": 17,
-      "per": 7.2,
-      "per_s": 8,
-      "rsi": 71,
-      "tend": "up",
-      "conviction": 42,
-      "signal": "NEUTRE",
-      "source": "live",
-      "actu": "Score 42/100 · RSI 71 · NEUTRE.",
-      "risq": "Source: brvm.org · 31/12/2026 22:46"
+      "risq": "Source: brvm.org · 01/01/2027 22:50"
     },
     {
       "t": "SCRC",
@@ -375,13 +318,13 @@ const dailyData = {
       "div": 12.1,
       "per": 7.2,
       "per_s": 8,
-      "rsi": 52,
+      "rsi": 51,
       "tend": "down",
       "conviction": 42,
       "signal": "NEUTRE",
       "source": "live",
-      "actu": "Score 42/100 · RSI 52 · NEUTRE.",
-      "risq": "Source: brvm.org · 31/12/2026 22:46"
+      "actu": "Score 42/100 · RSI 51 · NEUTRE.",
+      "risq": "Source: brvm.org · 01/01/2027 22:50"
     },
     {
       "t": "ABJC",
@@ -394,13 +337,13 @@ const dailyData = {
       "div": 6.5,
       "per": 9,
       "per_s": 10,
-      "rsi": 48,
+      "rsi": 45,
       "tend": "down",
       "conviction": 39,
       "signal": "NEUTRE",
       "source": "live",
-      "actu": "Score 39/100 · RSI 48 · NEUTRE.",
-      "risq": "Source: brvm.org · 31/12/2026 22:46"
+      "actu": "Score 39/100 · RSI 45 · NEUTRE.",
+      "risq": "Source: brvm.org · 01/01/2027 22:50"
     },
     {
       "t": "BICC",
@@ -413,13 +356,13 @@ const dailyData = {
       "div": 7.8,
       "per": 8.1,
       "per_s": 9,
-      "rsi": 49,
+      "rsi": 46,
       "tend": "down",
       "conviction": 39,
       "signal": "NEUTRE",
       "source": "live",
-      "actu": "Score 39/100 · RSI 49 · NEUTRE.",
-      "risq": "Source: brvm.org · 31/12/2026 22:46"
+      "actu": "Score 39/100 · RSI 46 · NEUTRE.",
+      "risq": "Source: brvm.org · 01/01/2027 22:50"
     },
     {
       "t": "BNBC",
@@ -432,13 +375,13 @@ const dailyData = {
       "div": 7,
       "per": 9,
       "per_s": 10,
-      "rsi": 49,
+      "rsi": 47,
       "tend": "down",
       "conviction": 39,
       "signal": "NEUTRE",
       "source": "live",
-      "actu": "Score 39/100 · RSI 49 · NEUTRE.",
-      "risq": "Source: brvm.org · 31/12/2026 22:46"
+      "actu": "Score 39/100 · RSI 47 · NEUTRE.",
+      "risq": "Source: brvm.org · 01/01/2027 22:50"
     },
     {
       "t": "BOAB",
@@ -457,7 +400,7 @@ const dailyData = {
       "signal": "NEUTRE",
       "source": "live",
       "actu": "Score 39/100 · RSI 49 · NEUTRE.",
-      "risq": "Source: brvm.org · 31/12/2026 22:46"
+      "risq": "Source: brvm.org · 01/01/2027 22:50"
     },
     {
       "t": "BOAM",
@@ -470,13 +413,32 @@ const dailyData = {
       "div": 7.2,
       "per": 8.1,
       "per_s": 9,
-      "rsi": 64,
+      "rsi": 65,
       "tend": "up",
       "conviction": 39,
       "signal": "NEUTRE",
       "source": "live",
-      "actu": "Score 39/100 · RSI 64 · NEUTRE.",
-      "risq": "Source: brvm.org · 31/12/2026 22:46"
+      "actu": "Score 39/100 · RSI 65 · NEUTRE.",
+      "risq": "Source: brvm.org · 01/01/2027 22:50"
+    },
+    {
+      "t": "BOAS",
+      "nom": "BOA SENEGAL",
+      "pays": "SN",
+      "sec": "SF",
+      "cours": 2295,
+      "var": 7900,
+      "vol": 0,
+      "div": 8.1,
+      "per": 8.1,
+      "per_s": 9,
+      "rsi": 46,
+      "tend": "down",
+      "conviction": 39,
+      "signal": "NEUTRE",
+      "source": "live",
+      "actu": "Score 39/100 · RSI 46 · NEUTRE.",
+      "risq": "Source: brvm.org · 01/01/2027 22:50"
     },
     {
       "t": "FTSC",
@@ -489,13 +451,32 @@ const dailyData = {
       "div": 8.8,
       "per": 9,
       "per_s": 10,
-      "rsi": 44,
+      "rsi": 45,
       "tend": "down",
       "conviction": 39,
       "signal": "NEUTRE",
       "source": "live",
-      "actu": "Score 39/100 · RSI 44 · NEUTRE.",
-      "risq": "Source: brvm.org · 31/12/2026 22:46"
+      "actu": "Score 39/100 · RSI 45 · NEUTRE.",
+      "risq": "Source: brvm.org · 01/01/2027 22:50"
+    },
+    {
+      "t": "LNBB",
+      "nom": "LOTERIE NAT.BJ",
+      "pays": "BJ",
+      "sec": "CD",
+      "cours": 524,
+      "var": 3700,
+      "vol": 0,
+      "div": 6.5,
+      "per": 9.9,
+      "per_s": 11,
+      "rsi": 48,
+      "tend": "down",
+      "conviction": 39,
+      "signal": "NEUTRE",
+      "source": "live",
+      "actu": "Score 39/100 · RSI 48 · NEUTRE.",
+      "risq": "Source: brvm.org · 01/01/2027 22:50"
     },
     {
       "t": "NEIC",
@@ -508,23 +489,23 @@ const dailyData = {
       "div": 7.1,
       "per": 9.9,
       "per_s": 11,
-      "rsi": 49,
+      "rsi": 48,
       "tend": "down",
       "conviction": 39,
       "signal": "NEUTRE",
       "source": "live",
-      "actu": "Score 39/100 · RSI 49 · NEUTRE.",
-      "risq": "Source: brvm.org · 31/12/2026 22:46"
+      "actu": "Score 39/100 · RSI 48 · NEUTRE.",
+      "risq": "Source: brvm.org · 01/01/2027 22:50"
     },
     {
-      "t": "SNTS",
-      "nom": "SONATEL",
-      "pays": "SN",
-      "sec": "TEL",
-      "cours": 82594,
-      "var": 4100,
+      "t": "SIBC",
+      "nom": "SIB CI",
+      "pays": "CI",
+      "sec": "SF",
+      "cours": 1771,
+      "var": 7180,
       "vol": 0,
-      "div": 8.9,
+      "div": 7.1,
       "per": 8.1,
       "per_s": 9,
       "rsi": 49,
@@ -533,7 +514,7 @@ const dailyData = {
       "signal": "NEUTRE",
       "source": "live",
       "actu": "Score 39/100 · RSI 49 · NEUTRE.",
-      "risq": "Source: brvm.org · 31/12/2026 22:46"
+      "risq": "Source: brvm.org · 01/01/2027 22:50"
     },
     {
       "t": "UNXC",
@@ -546,13 +527,13 @@ const dailyData = {
       "div": 8.2,
       "per": 9,
       "per_s": 10,
-      "rsi": 61,
+      "rsi": 60,
       "tend": "up",
       "conviction": 39,
       "signal": "NEUTRE",
       "source": "live",
-      "actu": "Score 39/100 · RSI 61 · NEUTRE.",
-      "risq": "Source: brvm.org · 31/12/2026 22:46"
+      "actu": "Score 39/100 · RSI 60 · NEUTRE.",
+      "risq": "Source: brvm.org · 01/01/2027 22:50"
     },
     {
       "t": "CBIBF",
@@ -571,7 +552,26 @@ const dailyData = {
       "signal": "NEUTRE",
       "source": "live",
       "actu": "Score 38/100 · RSI 71 · NEUTRE.",
-      "risq": "Source: brvm.org · 31/12/2026 22:46"
+      "risq": "Source: brvm.org · 01/01/2027 22:50"
+    },
+    {
+      "t": "NTLC",
+      "nom": "NESTLE CI",
+      "pays": "CI",
+      "sec": "CB",
+      "cours": 534,
+      "var": 11690,
+      "vol": 0,
+      "div": 5.5,
+      "per": 7.2,
+      "per_s": 8,
+      "rsi": 20,
+      "tend": "up",
+      "conviction": 38,
+      "signal": "NEUTRE",
+      "source": "live",
+      "actu": "Score 38/100 · RSI 20 · NEUTRE.",
+      "risq": "Source: brvm.org · 01/01/2027 22:50"
     },
     {
       "t": "ONTBF",
@@ -590,7 +590,7 @@ const dailyData = {
       "signal": "NEUTRE",
       "source": "live",
       "actu": "Score 38/100 · RSI 50 · NEUTRE.",
-      "risq": "Source: brvm.org · 31/12/2026 22:46"
+      "risq": "Source: brvm.org · 01/01/2027 22:50"
     },
     {
       "t": "CFAC",
@@ -603,13 +603,13 @@ const dailyData = {
       "div": 5.2,
       "per": 9.9,
       "per_s": 11,
-      "rsi": 49,
+      "rsi": 47,
       "tend": "down",
       "conviction": 34,
       "signal": "NEUTRE",
       "source": "live",
-      "actu": "Score 34/100 · RSI 49 · NEUTRE.",
-      "risq": "Source: brvm.org · 31/12/2026 22:46"
+      "actu": "Score 34/100 · RSI 47 · NEUTRE.",
+      "risq": "Source: brvm.org · 01/01/2027 22:50"
     },
     {
       "t": "ECOC",
@@ -622,13 +622,32 @@ const dailyData = {
       "div": 5,
       "per": 8.1,
       "per_s": 9,
-      "rsi": 43,
+      "rsi": 49,
       "tend": "down",
       "conviction": 34,
       "signal": "NEUTRE",
       "source": "live",
-      "actu": "Score 34/100 · RSI 43 · NEUTRE.",
-      "risq": "Source: brvm.org · 31/12/2026 22:46"
+      "actu": "Score 34/100 · RSI 49 · NEUTRE.",
+      "risq": "Source: brvm.org · 01/01/2027 22:50"
+    },
+    {
+      "t": "SGBC",
+      "nom": "SGBCI",
+      "pays": "CI",
+      "sec": "SF",
+      "cours": 2071,
+      "var": 37100,
+      "vol": 0,
+      "div": 5.3,
+      "per": 8.1,
+      "per_s": 9,
+      "rsi": 49,
+      "tend": "down",
+      "conviction": 34,
+      "signal": "NEUTRE",
+      "source": "live",
+      "actu": "Score 34/100 · RSI 49 · NEUTRE.",
+      "risq": "Source: brvm.org · 01/01/2027 22:50"
     },
     {
       "t": "BICB",
@@ -647,7 +666,26 @@ const dailyData = {
       "signal": "NEUTRE",
       "source": "live",
       "actu": "Score 32/100 · RSI 50 · NEUTRE.",
-      "risq": "Source: brvm.org · 31/12/2026 22:46"
+      "risq": "Source: brvm.org · 01/01/2027 22:50"
+    },
+    {
+      "t": "BOABF",
+      "nom": "BOA BURKINA",
+      "pays": "BF",
+      "sec": "SF",
+      "cours": 2929,
+      "var": 7900,
+      "vol": 0,
+      "div": 7.2,
+      "per": 8.1,
+      "per_s": 9,
+      "rsi": 52,
+      "tend": "down",
+      "conviction": 32,
+      "signal": "NEUTRE",
+      "source": "live",
+      "actu": "Score 32/100 · RSI 52 · NEUTRE.",
+      "risq": "Source: brvm.org · 01/01/2027 22:50"
     },
     {
       "t": "BOAC",
@@ -666,26 +704,7 @@ const dailyData = {
       "signal": "NEUTRE",
       "source": "live",
       "actu": "Score 32/100 · RSI 50 · NEUTRE.",
-      "risq": "Source: brvm.org · 31/12/2026 22:46"
-    },
-    {
-      "t": "BOAS",
-      "nom": "BOA SENEGAL",
-      "pays": "SN",
-      "sec": "SF",
-      "cours": 2295,
-      "var": 7900,
-      "vol": 0,
-      "div": 8.1,
-      "per": 8.1,
-      "per_s": 9,
-      "rsi": 53,
-      "tend": "down",
-      "conviction": 32,
-      "signal": "NEUTRE",
-      "source": "live",
-      "actu": "Score 32/100 · RSI 53 · NEUTRE.",
-      "risq": "Source: brvm.org · 31/12/2026 22:46"
+      "risq": "Source: brvm.org · 01/01/2027 22:50"
     },
     {
       "t": "CABC",
@@ -698,32 +717,13 @@ const dailyData = {
       "div": 7.5,
       "per": 9,
       "per_s": 10,
-      "rsi": 51,
+      "rsi": 52,
       "tend": "down",
       "conviction": 32,
       "signal": "NEUTRE",
       "source": "live",
-      "actu": "Score 32/100 · RSI 51 · NEUTRE.",
-      "risq": "Source: brvm.org · 31/12/2026 22:46"
-    },
-    {
-      "t": "LNBB",
-      "nom": "LOTERIE NAT.BJ",
-      "pays": "BJ",
-      "sec": "CD",
-      "cours": 524,
-      "var": 3700,
-      "vol": 0,
-      "div": 6.5,
-      "per": 9.9,
-      "per_s": 11,
-      "rsi": 51,
-      "tend": "down",
-      "conviction": 32,
-      "signal": "NEUTRE",
-      "source": "live",
-      "actu": "Score 32/100 · RSI 51 · NEUTRE.",
-      "risq": "Source: brvm.org · 31/12/2026 22:46"
+      "actu": "Score 32/100 · RSI 52 · NEUTRE.",
+      "risq": "Source: brvm.org · 01/01/2027 22:50"
     },
     {
       "t": "PRSC",
@@ -742,7 +742,7 @@ const dailyData = {
       "signal": "NEUTRE",
       "source": "live",
       "actu": "Score 32/100 · RSI 87 · NEUTRE.",
-      "risq": "Source: brvm.org · 31/12/2026 22:46"
+      "risq": "Source: brvm.org · 01/01/2027 22:50"
     },
     {
       "t": "SAFC",
@@ -755,32 +755,51 @@ const dailyData = {
       "div": 8.9,
       "per": 8.1,
       "per_s": 9,
+      "rsi": 51,
+      "tend": "down",
+      "conviction": 32,
+      "signal": "NEUTRE",
+      "source": "live",
+      "actu": "Score 32/100 · RSI 51 · NEUTRE.",
+      "risq": "Source: brvm.org · 01/01/2027 22:50"
+    },
+    {
+      "t": "SNTS",
+      "nom": "SONATEL",
+      "pays": "SN",
+      "sec": "TEL",
+      "cours": 82594,
+      "var": 4100,
+      "vol": 0,
+      "div": 8.9,
+      "per": 8.1,
+      "per_s": 9,
       "rsi": 52,
       "tend": "down",
       "conviction": 32,
       "signal": "NEUTRE",
       "source": "live",
       "actu": "Score 32/100 · RSI 52 · NEUTRE.",
-      "risq": "Source: brvm.org · 31/12/2026 22:46"
+      "risq": "Source: brvm.org · 01/01/2027 22:50"
     },
     {
-      "t": "SIBC",
-      "nom": "SIB CI",
+      "t": "STAC",
+      "nom": "SETAO CI",
       "pays": "CI",
-      "sec": "SF",
-      "cours": 1771,
-      "var": 7180,
+      "sec": "IN",
+      "cours": 2647,
+      "var": 2450,
       "vol": 0,
-      "div": 7.1,
-      "per": 8.1,
-      "per_s": 9,
-      "rsi": 50,
+      "div": 6.5,
+      "per": 9,
+      "per_s": 10,
+      "rsi": 54,
       "tend": "down",
       "conviction": 32,
       "signal": "NEUTRE",
       "source": "live",
-      "actu": "Score 32/100 · RSI 50 · NEUTRE.",
-      "risq": "Source: brvm.org · 31/12/2026 22:46"
+      "actu": "Score 32/100 · RSI 54 · NEUTRE.",
+      "risq": "Source: brvm.org · 01/01/2027 22:50"
     },
     {
       "t": "ETIT",
@@ -793,13 +812,13 @@ const dailyData = {
       "div": 0,
       "per": 8.1,
       "per_s": 9,
-      "rsi": 67,
+      "rsi": 68,
       "tend": "up",
       "conviction": 29,
       "signal": "ÉVITER",
       "source": "live",
-      "actu": "Score 29/100 · RSI 67 · ÉVITER.",
-      "risq": "Source: brvm.org · 31/12/2026 22:46"
+      "actu": "Score 29/100 · RSI 68 · ÉVITER.",
+      "risq": "Source: brvm.org · 01/01/2027 22:50"
     },
     {
       "t": "NSBC",
@@ -818,26 +837,7 @@ const dailyData = {
       "signal": "ÉVITER",
       "source": "live",
       "actu": "Score 27/100 · RSI 50 · ÉVITER.",
-      "risq": "Source: brvm.org · 31/12/2026 22:46"
-    },
-    {
-      "t": "SGBC",
-      "nom": "SGBCI",
-      "pays": "CI",
-      "sec": "SF",
-      "cours": 2071,
-      "var": 37100,
-      "vol": 0,
-      "div": 5.3,
-      "per": 8.1,
-      "per_s": 9,
-      "rsi": 50,
-      "tend": "down",
-      "conviction": 27,
-      "signal": "ÉVITER",
-      "source": "live",
-      "actu": "Score 27/100 · RSI 50 · ÉVITER.",
-      "risq": "Source: brvm.org · 31/12/2026 22:46"
+      "risq": "Source: brvm.org · 01/01/2027 22:50"
     }
   ]
 };
